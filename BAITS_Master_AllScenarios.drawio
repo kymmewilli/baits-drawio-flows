@@ -1,1 +1,227 @@
+<mxfile host="app.diagrams.net" modified="2024-02-10T00:00:00Z" agent="ConsolidatedFlow/1.0" version="22.1.6" editor="www.diagrams.net" type="device">
+  <!-- 
+      BAITS_Master_AllScenarios.drawio
+      Version: 1.0 - Spacious Layout
+      Palette: Professional Muted Colors
+      S1 Blue #0066CC   S2 Orange #E67E22   S3 Green #27AE60   S4 Purple #8E44AD
+      S5 Teal #16A085   S6 Yellow #F1C40F   S7 Red #C0392B     S8 Brown #8E6E53
+  -->
+  <diagram id="BAITS_MASTER" name="BAITS Consolidated - All Scenarios">
+    <mxGraphModel dx="2400" dy="1400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2600" pageHeight="1600" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
 
+        <!-- -------------------------------------------------------------------- -->
+        <!--                     BASE ARCHITECTURE LAYERS                        -->
+        <!-- -------------------------------------------------------------------- -->
+
+        <!-- PUBLIC INTERNET -->
+        <mxCell id="publicInternet" value="PUBLIC INTERNET" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F4EA;strokeColor=#A0CFA0;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="2400" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="externalInputs" value="External Inputs&#xa;(Applicants &amp; Funeral Homes)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#A0CFA0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="80" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="portalUI" value="Supportive Document Flow&#xa;(Portal UI)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#A0CFA0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="80" width="500" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- AWS CLOUD / BAITS -->
+        <mxCell id="awsCloud" value="AWS CLOUD – AUTODOC TENANT (BAITS)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F0FE;strokeColor=#A2B9E8;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="2400" height="200" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="baitsCore" value="BAITS Core&#xa;• Case &amp; Claim Management&#xa;• Portal / Worker Orchestration" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#A2B9E8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="220" width="270" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="pdfMetaDB" value="PDF + Metadata DB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#A2B9E8;" vertex="1" parent="1">
+          <mxGeometry x="370" y="220" width="200" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="dataLookupAPI" value="BAITS Data Lookup / Metadata API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#A2B9E8;" vertex="1" parent="1">
+          <mxGeometry x="600" y="220" width="300" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="pdfConverter" value="PDF Converter" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#A2B9E8;" vertex="1" parent="1">
+          <mxGeometry x="940" y="220" width="180" height="120" as="geometry"/>
+        </mxCell>
+
+        <!-- DMZ / IIB APIs -->
+        <mxCell id="dmzLayer" value="DMZ / MIDDLEWARE LAYER (IIB APIs)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#E5C07B;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="2400" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="committalAPI" value="Committal API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#E5C07B;" vertex="1" parent="1">
+          <mxGeometry x="60" y="440" width="200" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="webIndexingAPI" value="Web Indexing API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#E5C07B;" vertex="1" parent="1">
+          <mxGeometry x="300" y="440" width="200" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="retrievalAPI" value="Retrieval API (GetImageUrl)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#E5C07B;" vertex="1" parent="1">
+          <mxGeometry x="540" y="440" width="230" height="90" as="geometry"/>
+        </mxCell>
+
+        <!-- ENTERPRISE SERVICES -->
+        <mxCell id="enterpriseServices" value="HRA / DSS ENTERPRISE SERVICES" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F4EA;strokeColor=#A0CFA0;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="580" width="2400" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="imagingEngine" value="Imaging Engine / OneViewer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#A0CFA0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="620" width="250" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="webIndexDB" value="Web Indexing Database" 
+        <!-- -------------------------------------------------------------------- -->
+        <!--                     SCENARIO 1 – INTAKE & COMMITTAL (Blue)          -->
+        <!-- -------------------------------------------------------------------- -->
+
+        <!-- S1 Flow Boxes -->
+        <mxCell id="s1step1" value="S1‑1 Upload Supporting Document (Portal UI)" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#DCEBFF;strokeColor=#0066CC;fontColor=#003366;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="80" width="310" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="s1step2" value="S1‑2 BAITS Stores Raw Upload (Cache)" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#DCEBFF;strokeColor=#0066CC;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="230" width="270" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="s1step3" value="S1‑3 Convert to Normalized PDF" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#DCEBFF;strokeColor=#0066CC;" vertex="1" parent="1">
+          <mxGeometry x="1520" y="230" width="240" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="s1step4" value="S1‑4 Manager Approves PDF (Portal)" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#DCEBFF;strokeColor=#0066CC;" vertex="1" parent="1">
+          <mxGeometry x="1780" y="80" width="250" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="s1step5" value="S1‑5 Metadata + Approved PDF Saved in DB" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#DCEBFF;strokeColor=#0066CC;" vertex="1" parent="1">
+          <mxGeometry x="1780" y="230" width="260" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="s1step6" value="S1‑6 BAITS Worker Committal Trigger → IIB" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#DCEBFF;strokeColor=#0066CC;" vertex="1" parent="1">
+          <mxGeometry x="820" y="410" width="340" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="s1step7" value="S1‑7 IIB Sends to Imaging / Indexing" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#DCEBFF;strokeColor=#0066CC;" vertex="1" parent="1">
+          <mxGeometry x="680" y="610" width="310" height="45" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="s1step8" value="S1‑8 Final PDF Stored Authoritatively in FileNet" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#DCEBFF;strokeColor=#0066CC;" vertex="1" parent="1">
+          <mxGeometry x="680" y="780" width="360" height="45" as="geometry"/>
+        </mxCell>
+
+        <!-- S1 Flow Arrows -->
+        <mxCell id="s1f12" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0066CC;strokeWidth=2;" edge="1" parent="1" source="s1step1" target="s1step2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s1f23" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0066CC;strokeWidth=2;" edge="1" parent="1" source="s1step2" target="s1step3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s1f34" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0066CC;strokeWidth=2;dashed=1;" edge="1" parent="1" source="s1step3" target="s1step4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s1f45" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0066CC;strokeWidth=2;" edge="1" parent="1" source="s1step4" target="s1step5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s1f56" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0066CC;strokeWidth=2;" edge="1" parent="1" source="s1step5" target="s1step6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s1f67" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0066CC;strokeWidth=2;" edge="1" parent="1" source="s1step6" target="s1step7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s1f78" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0066CC;strokeWidth=2;" edge="1" parent="1" source="s1step7" target="s1step8"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- -------------------------------------------------------------------- -->
+        <!--               SCENARIO 2 – METADATA CORRECTION (Orange)              -->
+        <!-- -------------------------------------------------------------------- -->
+        <mxCell id="s2start" value="S2‑1 Metadata Correction Start" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#E67E22;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="450" width="230" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="s2mid" value="S2‑Mid Validate / Re‑Commit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#E67E22;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="450" width="230" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="s2end" value="S2‑End FileNet PDF Remains Authoritative" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#E67E22;" vertex="1" parent="1">
+          <mxGeometry x="1640" y="450" width="270" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="s2f1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#E67E22;strokeWidth=2;" edge="1" parent="1" source="s2start" target="s2mid"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s2f2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#E67E22;strokeWidth=2;" edge="1" parent="1" source="s2mid" target="s2end"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- -------------------------------------------------------------------- -->
+        <!--               SCENARIO 3 – BACKFILE / HISTORICAL (Green)            -->
+        <!-- -------------------------------------------------------------------- -->
+        <mxCell id="s3start" value="S3‑1 Scan Historical Docs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E9F7EF;strokeColor=#27AE60;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="620" width="210" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s3mid" value="S3‑Mid Index / Metadata Lookup" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E9F7EF;strokeColor=#27AE60;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="620" width="220" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s3end" value="S3‑End Backfile Indexed &amp; Stored" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E9F7EF;strokeColor=#27AE60;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="620" width="250" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s3f1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#27AE60;strokeWidth=2;" edge="1" parent="1" source="s3start" target="s3mid"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s3f2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#27AE60;strokeWidth=2;" edge="1" parent="1" source="s3mid" target="s3end"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- -------------------------------------------------------------------- -->
+        <!--                      SCENARIO 4 – VIEW EXISTING (Purple)            -->
+        <!-- -------------------------------------------------------------------- -->
+        <mxCell id="s4start" value="S4‑1 Open Case &amp; Documents Tab" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5EEF8;strokeColor=#8E44AD;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="780" width="230" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s4mid" value="S4‑Mid Retrieve FileNet URL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5EEF8;strokeColor=#8E44AD;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="780" width="230" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s4end" value="S4‑End Show Document in Viewer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5EEF8;strokeColor=#8E44AD;" vertex="1" parent="1">
+          <mxGeometry x="1640" y="780" width="250" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s4f1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#8E44AD;strokeWidth=2;" edge="1" parent="1" source="s4start" target="s4mid"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s4f2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#8E44AD;strokeWidth=2;" edge="1" parent="1" source="s4mid" target="s4end"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- ========================================================== -->
+        <!-- END OF PART 2 - paste Part 3 directly after this comment!  -->
+        <!-- ========================================================== -->
+        <!-- -------------------------------------------------------------------- -->
+        <!--                      SCENARIO 5 – SEARCH / IMAGING (Teal)           -->
+        <!-- -------------------------------------------------------------------- -->
+        <mxCell id="s5start" value="S5‑1 Search Case Index" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F8F5;strokeColor=#16A085;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="940" width="230" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s5mid" value="S5‑Mid Query Imaging DB / BAITS API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F8F5;strokeColor=#16A085;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="940" width="250" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s5end" value="S5‑End Display Results / Metadata" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F8F5;strokeColor=#16A085;" vertex="1" parent="1">
+          <mxGeometry x="1650" y="940" width="250" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s5f1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#16A085;strokeWidth=2;" edge="1" parent="1" source="s5start" target="s5mid"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s5f2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#16A085;strokeWidth=2;" edge="1" parent="1" source="s5mid" target="s5end"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- -------------------------------------------------------------------- -->
+        <!--                       SCENARIO 6 – CUSTOM LETTER (Yellow)           -->
+        <!-- -------------------------------------------------------------------- -->
+        <mxCell id="s6start" value="S6‑1 Select Notice Template" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF9E7;strokeColor=#F1C40F;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="1100" width="230" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s6mid" value="S6‑Mid Generate PDF (eForms)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF9E7;strokeColor=#F1C40F;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="1100" width="250" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s6end" value="S6‑End Final Review &amp; Approval" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF9E7;strokeColor=#F1C40F;" vertex="1" parent="1">
+          <mxGeometry x="1650" y="1100" width="250" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s6f1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#F1C40F;strokeWidth=2;" edge="1" parent="1" source="s6start" target="s6mid"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s6f2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#F1C40F;strokeWidth=2;" edge="1" parent="1" source="s6mid" target="s6end"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- -------------------------------------------------------------------- -->
+        <!--                      SCENARIO 7 – NOTICES / eFORMS (Red)            -->
+        <!-- -------------------------------------------------------------------- -->
+        <mxCell id="s7start" value="S7‑1 Generate Standard Notice" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEDEC;strokeColor=#C0392B;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="1260" width="250" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s7mid" value="S7‑Mid Send to PTM Shared Mail Location" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEDEC;strokeColor=#C0392B;" vertex="1" parent="1">
+          <mxGeometry x="1380" y="1260" width="290" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s7end" value="S7‑End Record and Archive" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEDEC;strokeColor=#C0392B;" vertex="1" parent="1">
+          <mxGeometry x="1700" y="1260" width="230" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s7f1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#C0392B;strokeWidth=2;" edge="1" parent="1" source="s7start" target="s7mid"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s7f2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#C0392B;strokeWidth=2;" edge="1" parent="1" source="s7mid" target="s7end"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- -------------------------------------------------------------------- -->
+        <!--                      SCENARIO 8 – PORTAL UPLOAD (Brown)             -->
+        <!-- -------------------------------------------------------------------- -->
+        <mxCell id="s8start" value="S8‑1 Upload External File (Portal)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F6EEE2;strokeColor=#8E6E53;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="1420" width="250" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s8mid" value="S8‑Mid Review / Approval in Portal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F6EEE2;strokeColor=#8E6E53;" vertex="1" parent="1">
+          <mxGeometry x="1380" y="1420" width="270" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s8end" value="S8‑End Commit to BAITS Process" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F6EEE2;strokeColor=#8E6E53;" vertex="1" parent="1">
+          <mxGeometry x="1670" y="1420" width="250" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s8f1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#8E6E53;strokeWidth=2;" edge="1" parent="1" source="s8start" target="s8mid"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s8f2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#8E6E53;strokeWidth=2;" edge="1" parent="1" source="s8mid" target="s8end"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
