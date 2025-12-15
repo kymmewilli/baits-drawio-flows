@@ -11,11 +11,6 @@
       <root>
         <mxCell id="0"/>
         <mxCell id="1" parent="0"/>
-
-        <!-- -------------------------------------------------------------------- -->
-        <!--                     BASE ARCHITECTURE LAYERS                        -->
-        <!-- -------------------------------------------------------------------- -->
-
         <!-- PUBLIC INTERNET -->
         <mxCell id="publicInternet" value="PUBLIC INTERNET" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F4EA;strokeColor=#A0CFA0;fontSize=14;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="40" width="2400" height="120" as="geometry"/>
@@ -67,10 +62,6 @@
           <mxGeometry x="60" y="620" width="250" height="90" as="geometry"/>
         </mxCell>
         <mxCell id="webIndexDB" value="Web Indexing Database" 
-        <!-- -------------------------------------------------------------------- -->
-        <!--                     SCENARIO 1 – INTAKE & COMMITTAL (Blue)          -->
-        <!-- -------------------------------------------------------------------- -->
-
         <!-- S1 Flow Boxes -->
         <mxCell id="s1step1" value="S1‑1 Upload Supporting Document (Portal UI)" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#DCEBFF;strokeColor=#0066CC;fontColor=#003366;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="880" y="80" width="310" height="60" as="geometry"/>
@@ -103,7 +94,6 @@
         <mxCell id="s1step8" value="S1‑8 Final PDF Stored Authoritatively in FileNet" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#DCEBFF;strokeColor=#0066CC;" vertex="1" parent="1">
           <mxGeometry x="680" y="780" width="360" height="45" as="geometry"/>
         </mxCell>
-
         <!-- S1 Flow Arrows -->
         <mxCell id="s1f12" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0066CC;strokeWidth=2;" edge="1" parent="1" source="s1step1" target="s1step2"><mxGeometry relative="1" as="geometry"/></mxCell>
         <mxCell id="s1f23" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0066CC;strokeWidth=2;" edge="1" parent="1" source="s1step2" target="s1step3"><mxGeometry relative="1" as="geometry"/></mxCell>
@@ -112,10 +102,6 @@
         <mxCell id="s1f56" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0066CC;strokeWidth=2;" edge="1" parent="1" source="s1step5" target="s1step6"><mxGeometry relative="1" as="geometry"/></mxCell>
         <mxCell id="s1f67" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0066CC;strokeWidth=2;" edge="1" parent="1" source="s1step6" target="s1step7"><mxGeometry relative="1" as="geometry"/></mxCell>
         <mxCell id="s1f78" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0066CC;strokeWidth=2;" edge="1" parent="1" source="s1step7" target="s1step8"><mxGeometry relative="1" as="geometry"/></mxCell>
-
-        <!-- -------------------------------------------------------------------- -->
-        <!--               SCENARIO 2 – METADATA CORRECTION (Orange)              -->
-        <!-- -------------------------------------------------------------------- -->
         <mxCell id="s2start" value="S2‑1 Metadata Correction Start" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#E67E22;" vertex="1" parent="1">
           <mxGeometry x="1100" y="450" width="230" height="50" as="geometry"/>
         </mxCell>
@@ -127,10 +113,6 @@
         </mxCell>
         <mxCell id="s2f1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#E67E22;strokeWidth=2;" edge="1" parent="1" source="s2start" target="s2mid"><mxGeometry relative="1" as="geometry"/></mxCell>
         <mxCell id="s2f2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#E67E22;strokeWidth=2;" edge="1" parent="1" source="s2mid" target="s2end"><mxGeometry relative="1" as="geometry"/></mxCell>
-
-        <!-- -------------------------------------------------------------------- -->
-        <!--               SCENARIO 3 – BACKFILE / HISTORICAL (Green)            -->
-        <!-- -------------------------------------------------------------------- -->
         <mxCell id="s3start" value="S3‑1 Scan Historical Docs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E9F7EF;strokeColor=#27AE60;" vertex="1" parent="1">
           <mxGeometry x="1100" y="620" width="210" height="45" as="geometry"/>
         </mxCell>
@@ -142,10 +124,6 @@
         </mxCell>
         <mxCell id="s3f1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#27AE60;strokeWidth=2;" edge="1" parent="1" source="s3start" target="s3mid"><mxGeometry relative="1" as="geometry"/></mxCell>
         <mxCell id="s3f2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#27AE60;strokeWidth=2;" edge="1" parent="1" source="s3mid" target="s3end"><mxGeometry relative="1" as="geometry"/></mxCell>
-
-        <!-- -------------------------------------------------------------------- -->
-        <!--                      SCENARIO 4 – VIEW EXISTING (Purple)            -->
-        <!-- -------------------------------------------------------------------- -->
         <mxCell id="s4start" value="S4‑1 Open Case &amp; Documents Tab" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5EEF8;strokeColor=#8E44AD;" vertex="1" parent="1">
           <mxGeometry x="1100" y="780" width="230" height="45" as="geometry"/>
         </mxCell>
@@ -157,13 +135,6 @@
         </mxCell>
         <mxCell id="s4f1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#8E44AD;strokeWidth=2;" edge="1" parent="1" source="s4start" target="s4mid"><mxGeometry relative="1" as="geometry"/></mxCell>
         <mxCell id="s4f2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#8E44AD;strokeWidth=2;" edge="1" parent="1" source="s4mid" target="s4end"><mxGeometry relative="1" as="geometry"/></mxCell>
-
-        <!-- ========================================================== -->
-        <!-- END OF PART 2 - paste Part 3 directly after this comment!  -->
-        <!-- ========================================================== -->
-        <!-- -------------------------------------------------------------------- -->
-        <!--                      SCENARIO 5 – SEARCH / IMAGING (Teal)           -->
-        <!-- -------------------------------------------------------------------- -->
         <mxCell id="s5start" value="S5‑1 Search Case Index" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F8F5;strokeColor=#16A085;" vertex="1" parent="1">
           <mxGeometry x="1100" y="940" width="230" height="45" as="geometry"/>
         </mxCell>
@@ -175,10 +146,6 @@
         </mxCell>
         <mxCell id="s5f1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#16A085;strokeWidth=2;" edge="1" parent="1" source="s5start" target="s5mid"><mxGeometry relative="1" as="geometry"/></mxCell>
         <mxCell id="s5f2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#16A085;strokeWidth=2;" edge="1" parent="1" source="s5mid" target="s5end"><mxGeometry relative="1" as="geometry"/></mxCell>
-
-        <!-- -------------------------------------------------------------------- -->
-        <!--                       SCENARIO 6 – CUSTOM LETTER (Yellow)           -->
-        <!-- -------------------------------------------------------------------- -->
         <mxCell id="s6start" value="S6‑1 Select Notice Template" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF9E7;strokeColor=#F1C40F;" vertex="1" parent="1">
           <mxGeometry x="1100" y="1100" width="230" height="45" as="geometry"/>
         </mxCell>
@@ -190,10 +157,6 @@
         </mxCell>
         <mxCell id="s6f1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#F1C40F;strokeWidth=2;" edge="1" parent="1" source="s6start" target="s6mid"><mxGeometry relative="1" as="geometry"/></mxCell>
         <mxCell id="s6f2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#F1C40F;strokeWidth=2;" edge="1" parent="1" source="s6mid" target="s6end"><mxGeometry relative="1" as="geometry"/></mxCell>
-
-        <!-- -------------------------------------------------------------------- -->
-        <!--                      SCENARIO 7 – NOTICES / eFORMS (Red)            -->
-        <!-- -------------------------------------------------------------------- -->
         <mxCell id="s7start" value="S7‑1 Generate Standard Notice" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEDEC;strokeColor=#C0392B;" vertex="1" parent="1">
           <mxGeometry x="1100" y="1260" width="250" height="45" as="geometry"/>
         </mxCell>
@@ -205,10 +168,6 @@
         </mxCell>
         <mxCell id="s7f1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#C0392B;strokeWidth=2;" edge="1" parent="1" source="s7start" target="s7mid"><mxGeometry relative="1" as="geometry"/></mxCell>
         <mxCell id="s7f2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#C0392B;strokeWidth=2;" edge="1" parent="1" source="s7mid" target="s7end"><mxGeometry relative="1" as="geometry"/></mxCell>
-
-        <!-- -------------------------------------------------------------------- -->
-        <!--                      SCENARIO 8 – PORTAL UPLOAD (Brown)             -->
-        <!-- -------------------------------------------------------------------- -->
         <mxCell id="s8start" value="S8‑1 Upload External File (Portal)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F6EEE2;strokeColor=#8E6E53;" vertex="1" parent="1">
           <mxGeometry x="1100" y="1420" width="250" height="45" as="geometry"/>
         </mxCell>
